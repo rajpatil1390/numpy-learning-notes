@@ -1,6 +1,6 @@
 # Python Learning Journey
 
-This repository contains my Python learning notebooks, NumPy practice files, image matrix practice, and beginner-level Python mini projects.
+This repository contains my Python learning notebooks, NumPy practice files, image matrix practice, & beginner-level Python mini projects.
 
 ---
 
