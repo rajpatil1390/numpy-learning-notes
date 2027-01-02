@@ -68,7 +68,7 @@ python-learning-journey/
 
 ## Purpose
 
-I created this repository to practice Python and NumPy step by step, build a strong foundation in data science, and organize my learning work in a professional way.
+I creat this repository to practice Python and NumPy step by step, build a strong foundation in data science, and organize my learning work in a professional way.
 
 ---
 
